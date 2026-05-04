@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abo-Neil Clinic | Patient Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="dashboard-body">
+  <header class="navbar branded-navbar">
+    <a href="/" class="brand-block compact-brand">
+      <img src="assets/logo.png" alt="Abo-Neil Clinic logo" class="brand-logo small-logo" />
+      <div class="brand-text">
+        <h1>Abo-Neil Clinic</h1>
+        <p data-ar="لوحة تحكم المريض" data-en="Patient Dashboard">لوحة تحكم المريض</p>
+      </div>
+    </a>
+    <div class="nav-actions">
+      <button class="lang-btn" id="langToggle">English</button>
+      <button class="login-open danger" id="logoutBtn" data-ar="تسجيل خروج" data-en="Logout">تسجيل خروج</button>
+    </div>
+  </header>
+
+  <main class="dashboard-layout">
+    <section class="dash-card profile-card">
+      <span class="small-title" data-ar="لوحة المريض" data-en="Patient dashboard">لوحة المريض</span>
+      <h1 id="welcomeTitle">أهلاً</h1>
+      <p id="userInfo" class="muted"></p>
+      <p data-ar="احجز موعدك وتابع حالته من هنا." data-en="Book and track your appointment here.">احجز موعدك وتابع حالته من هنا.</p>
+    </section>
+
+    <section class="dash-card">
+      <h2 data-ar="حجز موعد جديد" data-en="Book new appointment">حجز موعد جديد</h2>
+      <div id="dashMsg" class="message hidden"></div>
+      <form id="bookingForm" class="dash-form">
+        <label data-ar="التاريخ" data-en="Date">التاريخ</label>
+        <input type="date" name="date" required />
+
+        <label data-ar="الوقت" data-en="Time">الوقت</label>
+        <select name="time" required>
+          <option value="" data-ar="اختر وقت" data-en="Select time">اختر وقت</option>
+          <option>10:00</option><option>11:00</option><option>12:00</option>
+          <option>01:00</option><option>02:00</option><option>03:00</option>
+          <option>04:00</option><option>05:00</option><option>06:00</option>
+        </select>
+
+        <label data-ar="الخدمة" data-en="Service">الخدمة</label>
+        <select name="service" id="serviceSelect" required></select>
+
+        <label data-ar="سبب الزيارة" data-en="Reason">سبب الزيارة</label>
+        <textarea name="reason" required placeholder="مثال: ألم في الضرس أو تنظيف"></textarea>
+
+        <button class="btn primary" data-ar="تأكيد الحجز" data-en="Confirm booking">تأكيد الحجز</button>
+      </form>
+    </section>
+
+    <section class="dash-card wide">
+      <div class="dash-head">
+        <h2 data-ar="مواعيدي" data-en="My appointments">مواعيدي</h2>
+        <button class="btn secondary" id="refreshBtn" data-ar="تحديث" data-en="Refresh">تحديث</button>
+      </div>
+      <div id="appointmentsList" class="appointment-list"></div>
+    </section>
+  </main>
+
+  <script src="dashboard.js"></script>
+</body>
+</html>

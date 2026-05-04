@@ -1,0 +1,36 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "role": "doctor",
+      "name": "Dr. Ahmed Abo-Neil",
+      "nameAr": "د. أحمد أبو النيل",
+      "specialty": "Dentist",
+      "specialtyAr": "دكتور أسنان",
+      "username": "elsayed",
+      "passwordHash": "8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923adc6c92",
+      "email": "doctor@aboneilclinic.com",
+      "phone": "01061645738"
+    }
+  ],
+  "appointments": [
+    {
+      "id": 1,
+      "patientId": null,
+      "patientName": "Demo Patient",
+      "patientPhone": "01012345678",
+      "patientEmail": "demo@example.com",
+      "date": "2026-06-01",
+      "time": "10:00",
+      "service": "Dental Cleaning",
+      "reason": "Regular teeth cleaning",
+      "status": "approved",
+      "notes": "Demo appointment",
+      "createdAt": "2026-05-04T17:55:18.862299"
+    }
+  ],
+  "counters": {
+    "userId": 2,
+    "appointmentId": 2
+  }
+}

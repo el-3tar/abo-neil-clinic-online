@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Clinic | Abo-Neil</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar branded-navbar">
+    <a href="#home" class="brand-block">
+      <img src="assets/logo.png" alt="Abo-Neil Clinic logo" class="brand-logo" />
+      <div class="brand-text">
+        <h1>Abo-Neil Clinic</h1>
+        <p data-ar="د. أحمد أبو النيل — دكتور أسنان" data-en="Dr. Ahmed Abo-Neil — Dentist">د. أحمد أبو النيل — دكتور أسنان</p>
+      </div>
+    </a>
+
+    <nav class="nav-links">
+      <a href="#home" data-ar="الرئيسية" data-en="Home">الرئيسية</a>
+      <a href="#services" data-ar="الخدمات" data-en="Services">الخدمات</a>
+      <a href="#booking" data-ar="الحجز" data-en="Booking">الحجز</a>
+      <a href="#about" data-ar="عن العيادة" data-en="About clinic">عن العيادة</a>
+      <a href="#contact" data-ar="تواصل" data-en="Contact">تواصل</a>
+    </nav>
+
+    <div class="nav-actions">
+      <button class="lang-btn" id="langToggle">English</button>
+      <button class="login-open" id="loginOpen" data-ar="دخول / تسجيل" data-en="Login / Register">دخول / تسجيل</button>
+    </div>
+  </header>
+
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <span class="tag" data-ar="عيادة أسنان ذكية" data-en="Smart Dental Clinic">عيادة أسنان ذكية</span>
+      <h1 data-ar="ابتسامتك تبدأ من هنا" data-en="Your smile starts here">ابتسامتك تبدأ من هنا</h1>
+      <p data-ar="نظام حجز إلكتروني متكامل لعيادة د. أحمد محمد أبو النيل. احجز موعدك، تابع حالة الحجز، والدكتور يقدر يدير كل المواعيد من خلالة."
+         data-en="A complete dental booking system for Dr. Ahmed Abo-Neil. Book appointments, track status, and let the doctor manage everything from a real dashboard.">
+        نظام حجز إلكتروني متكامل لعيادة د. أحمد أبو النيل. احجز موعدك، تابع حالة الحجز، والدكتور يقدر يدير كل المواعيد من لوحة تحكم حقيقية.
+      </p>
+
+      <div class="hero-actions">
+        <a href="#booking" class="btn primary" data-ar="احجز موعدك الآن ←" data-en="Book now →">احجز موعدك الآن ←</a>
+        <a href="#services" class="btn secondary" data-ar="شاهد الخدمات" data-en="View services">شاهد الخدمات</a>
+      </div>
+
+      <div class="stats">
+        <div><strong>+١٢٠٠</strong><span data-ar="مريض سعيد" data-en="Happy patients">مريض سعيد</span></div>
+        <div><strong>٩٨٪</strong><span data-ar="رضا العملاء" data-en="Satisfaction">رضا العملاء</span></div>
+        <div><strong>٢٤س</strong><span data-ar="متابعة سريعة" data-en="Fast support">متابعة سريعة</span></div>
+      </div>
+    </div>
+
+    <div class="hero-card">
+      <div class="floating-card">⭐ 4.9</div>
+      <div class="tooth-card">
+        <img src="assets/logo.png" alt="Abo-Neil Clinic logo" />
+        <h3 data-ar="Abo-Neil Clinic" data-en="Abo-Neil Clinic">Abo-Neil Clinic</h3>
+        <p data-ar="د. أحمد أبو النيل — دكتور أسنان" data-en="Dr. Ahmed Abo-Neil — Dentist">د. أحمد أبو النيل — دكتور أسنان</p>
+        <a href="tel:01061645738">01061645738</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="services">
+    <span class="small-title" data-ar="خدماتنا" data-en="Services">خدماتنا</span>
+    <h2 data-ar="رعاية أسنان متكاملة" data-en="Complete dental care">رعاية أسنان متكاملة</h2>
+    <p class="section-desc" data-ar="اختار الخدمة المناسبة واحجز موعدك بسهولة" data-en="Choose the right service and book easily">اختار الخدمة المناسبة واحجز موعدك بسهولة</p>
+
+    <div class="services clickable-services">
+      <button class="service-card clickable-service open-auth"><span>🦷</span><h3 data-ar="كشف ألم الأسنان" data-en="Tooth pain check">كشف ألم الأسنان</h3><p data-ar="تشخيص سريع وعلاج مناسب" data-en="Fast diagnosis and care">تشخيص سريع وعلاج مناسب</p></button>
+      <button class="service-card clickable-service open-auth"><span>✨</span><h3 data-ar="تنظيف الأسنان" data-en="Dental cleaning">تنظيف الأسنان</h3><p data-ar="ابتسامة أنظف وأكثر صحة" data-en="Cleaner and healthier smile">ابتسامة أنظف وأكثر صحة</p></button>
+      <button class="service-card clickable-service open-auth"><span>🪥</span><h3 data-ar="حشو الأسنان" data-en="Dental filling">حشو الأسنان</h3><p data-ar="حشو آمن ومريح" data-en="Safe and comfortable filling">حشو آمن ومريح</p></button>
+      <button class="service-card clickable-service open-auth"><span>😁</span><h3 data-ar="تبييض الأسنان" data-en="Teeth whitening">تبييض الأسنان</h3><p data-ar="نتيجة جميلة ومظهر أفضل" data-en="Bright and confident look">نتيجة جميلة ومظهر أفضل</p></button>
+    </div>
+  </section>
+
+  <section class="booking-strip" id="booking">
+    <div>
+      <span class="small-title" data-ar="الحجز الإلكتروني" data-en="Online booking">الحجز الإلكتروني</span>
+      <h2 data-ar="احجز موعدك في دقائق" data-en="Book your appointment in minutes">احجز موعدك في دقائق</h2>
+      <p data-ar="سجّل حساب كمريض، ثم احجز الموعد. الحجز بيتسجل فعلاً في قاعدة البيانات والدكتور يقدر يشوفه ويوافق عليه."
+         data-en="Create a patient account, then book. The appointment is saved to the database and the doctor can approve it.">
+        سجّل حساب كمريض، ثم احجز الموعد. الحجز بيتسجل فعلاً في قاعدة البيانات والدكتور يقدر يشوفه ويوافق عليه.
+      </p>
+    </div>
+    <button class="btn primary" id="bookingLoginBtn" data-ar="ابدأ الحجز" data-en="Start booking">ابدأ الحجز</button>
+  </section>
+
+  <section class="about" id="about">
+    <div>
+      <span class="small-title" data-ar="عن العيادة" data-en="About clinic">عن العيادة</span>
+      <h2 data-ar="تجربة علاج سهلة ومريحة" data-en="A simple and comfortable dental experience">تجربة علاج سهلة ومريحة</h2>
+      <p data-ar="الهدف من النظام هو تقليل الزحمة، تنظيم المواعيد، وتسهيل تجربة المريض من أول تسجيل الحساب لحد متابعة حالة الحجز."
+         data-en="The system reduces crowding, organizes appointments, and improves the patient experience from registration to appointment tracking.">
+        الهدف من النظام هو تقليل الزحمة، تنظيم المواعيد، وتسهيل تجربة المريض من أول تسجيل الحساب لحد متابعة حالة الحجز.
+      </p>
+    </div>
+    <div class="features">
+      <div><span>📅</span><h3 data-ar="حجز منظم" data-en="Organized booking">حجز منظم</h3><p data-ar="اختيار اليوم والوقت والخدمة" data-en="Choose date, time, and service">اختيار اليوم والوقت والخدمة</p></div>
+      <div><span>👨‍⚕️</span><h3 data-ar="لوحة للدكتور" data-en="Doctor dashboard">لوحة للدكتور</h3><p data-ar="إدارة ومتابعة كل المواعيد" data-en="Manage all appointments">إدارة ومتابعة كل المواعيد</p></div>
+      <div><span>💬</span><h3 data-ar="متابعة مستمرة" data-en="Continuous follow-up">متابعة مستمرة</h3><p data-ar="متابعة على مدار أيام الأسبوع على واتس العيادة" data-en="Follow-up all week on the clinic WhatsApp">متابعة على مدار أيام الأسبوع على واتس العيادة</p></div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="contact-info">
+      <span class="small-title" data-ar="تواصل معنا" data-en="Contact us">تواصل معنا</span>
+      <h2 data-ar="محتاج مساعدة؟" data-en="Need help?">محتاج مساعدة؟</h2>
+      <div class="info-item"><span>☎️</span><div><h3 data-ar="رقم الحجز" data-en="Booking phone">رقم الحجز</h3><p>01061645738</p></div></div>
+      <div class="info-item"><span>🦷</span><div><h3 data-ar="الدكتور" data-en="Doctor">الدكتور</h3><p data-ar="د. أحمد أبو النيل" data-en="Dr. Ahmed Abo-Neil">د. أحمد أبو النيل</p></div></div>
+      <div class="info-item"><span>🕘</span><div><h3 data-ar="المواعيد" data-en="Working hours">المواعيد</h3><p data-ar="السبت إلى الخميس | 6:30 مساءً - 11:00 مساءً" data-en="Sat - Thu | 6:30 PM - 11:00 PM">السبت إلى الخميس | 6:30 مساءً - 11:00 مساءً</p></div></div>
+    </div>
+    <form class="contact-form" id="contactForm">
+      <label data-ar="الاسم" data-en="Name">الاسم</label>
+      <input required />
+      <label data-ar="رقم الهاتف" data-en="Phone">رقم الهاتف</label>
+      <input required />
+      <label data-ar="رسالتك" data-en="Message">رسالتك</label>
+      <textarea required></textarea>
+      <button class="btn primary" data-ar="إرسال الرسالة" data-en="Send message">إرسال الرسالة</button>
+      <p id="contactSuccess" class="success-msg" data-ar="✅ تم إرسال رسالتك بنجاح" data-en="✅ Message sent successfully">✅ تم إرسال رسالتك بنجاح</p>
+    </form>
+  </section>
+
+  <footer>
+    <div class="footer-grid footer-grid-custom">
+      <div class="footer-brand-block">
+        <div class="footer-brand">
+          <img src="assets/logo.png" alt="logo" class="footer-brand-logo" />
+          <div>
+            <h3>Abo-Neil Clinic</h3>
+            <p data-ar="نظام عيادة أسنان ذكي لحجز ومتابعة المواعيد." data-en="A smart dental clinic system for booking and appointment tracking.">نظام عيادة أسنان ذكي لحجز ومتابعة المواعيد.</p>
+          </div>
+        </div>
+      </div>
+      <div><h3 data-ar="روابط" data-en="Links">روابط</h3><a href="#home" data-ar="الرئيسية" data-en="Home">الرئيسية</a><a href="#services" data-ar="الخدمات" data-en="Services">الخدمات</a><a href="#booking" data-ar="الحجز" data-en="Booking">الحجز</a></div>
+      <div><h3 data-ar="الدكتور" data-en="Doctor">الدكتور</h3><a>Dr. Ahmed Abo-Neil</a><a>Dentist</a><a>01061645738</a></div>
+    </div>
+    <p class="copy">© Abo-Neil Clinic — <span data-ar="تم التصميم والتطوير بواسطة Elsayed Sameh" data-en="Powered and designed by Elsayed Sameh">تم التصميم والتطوير بواسطة Elsayed Sameh</span></p>
+  </footer>
+
+  <div class="modal" id="authModal">
+    <div class="modal-card">
+      <button class="close" id="closeModal">✕</button>
+      <div class="auth-tabs">
+        <button class="auth-tab active" data-tab="patientLogin" data-ar="دخول المريض" data-en="Patient login">دخول المريض</button>
+        <button class="auth-tab" data-tab="register" data-ar="تسجيل" data-en="Register">تسجيل</button>
+        <button class="auth-tab" data-tab="doctorLogin" data-ar="دخول الدكتور" data-en="Doctor login">دخول الدكتور</button>
+      </div>
+      <div id="authMsg" class="message hidden"></div>
+
+      <form id="patientLogin" class="auth-panel active">
+        <label data-ar="البريد الإلكتروني" data-en="Email">البريد الإلكتروني</label>
+        <input type="email" name="email" required />
+        <label data-ar="كلمة المرور" data-en="Password">كلمة المرور</label>
+        <input type="password" name="password" required />
+        <button class="btn primary" data-ar="دخول كمريض" data-en="Login as patient">دخول كمريض</button>
+      </form>
+
+      <form id="register" class="auth-panel">
+        <label data-ar="الاسم بالكامل" data-en="Full name">الاسم بالكامل</label>
+        <input name="name" required />
+        <label data-ar="البريد الإلكتروني" data-en="Email">البريد الإلكتروني</label>
+        <input type="email" name="email" required />
+        <label data-ar="رقم الهاتف" data-en="Phone">رقم الهاتف</label>
+        <input name="phone" required />
+        <label data-ar="كلمة المرور" data-en="Password">كلمة المرور</label>
+        <input type="password" name="password" required />
+        <button class="btn primary" data-ar="إنشاء حساب" data-en="Create account">إنشاء حساب</button>
+      </form>
+
+      <form id="doctorLogin" class="auth-panel">
+        <label data-ar="اسم المستخدم" data-en="Username">اسم المستخدم</label>
+        <input name="username" required />
+        <label data-ar="كلمة المرور" data-en="Password">كلمة المرور</label>
+        <input type="password" name="password" required />
+        <button class="btn primary" data-ar="دخول الدكتور" data-en="Doctor login">دخول الدكتور</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

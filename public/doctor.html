@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abo-Neil Clinic | Doctor Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="dashboard-body">
+  <header class="navbar branded-navbar">
+    <a href="/" class="brand-block compact-brand">
+      <img src="assets/logo.png" alt="Abo-Neil Clinic logo" class="brand-logo small-logo" />
+      <div class="brand-text">
+        <h1>Abo-Neil Clinic</h1>
+        <p data-ar="لوحة تحكم الدكتور — د. أحمد أبو النيل" data-en="Doctor Dashboard — Dr. Ahmed Abo-Neil">لوحة تحكم الدكتور — د. أحمد أبو النيل</p>
+      </div>
+    </a>
+    <div class="nav-actions">
+      <button class="lang-btn" id="langToggle">English</button>
+      <button class="login-open danger" id="logoutBtn" data-ar="تسجيل خروج" data-en="Logout">تسجيل خروج</button>
+    </div>
+  </header>
+
+  <main class="doctor-layout">
+    <section class="dash-card wide">
+      <span class="small-title" data-ar="لوحة الدكتور" data-en="Doctor dashboard">لوحة الدكتور</span>
+      <h1 data-ar="إدارة مواعيد عيادة أبو النيل" data-en="Abo-Neil Clinic appointments">إدارة مواعيد عيادة أبو النيل</h1>
+      <p data-ar="هنا الدكتور يقدر يشوف الحجوزات، يوافق، يلغي، يكمل الكشف، ويكتب ملاحظات."
+         data-en="Here the doctor can view bookings, approve, cancel, complete, and save notes.">
+        هنا الدكتور يقدر يشوف الحجوزات، يوافق، يلغي، يكمل الكشف، ويكتب ملاحظات.
+      </p>
+    </section>
+
+    <section class="stats-grid">
+      <div class="stat-card"><strong id="statTotal">0</strong><span data-ar="كل الحجوزات" data-en="Total">كل الحجوزات</span></div>
+      <div class="stat-card"><strong id="statPending">0</strong><span data-ar="قيد الانتظار" data-en="Pending">قيد الانتظار</span></div>
+      <div class="stat-card"><strong id="statApproved">0</strong><span data-ar="تمت الموافقة" data-en="Approved">تمت الموافقة</span></div>
+      <div class="stat-card"><strong id="statCompleted">0</strong><span data-ar="تم الكشف" data-en="Completed">تم الكشف</span></div>
+    </section>
+
+    <section class="dash-card wide">
+      <div class="dash-head">
+        <h2 data-ar="كل المواعيد" data-en="All appointments">كل المواعيد</h2>
+        <button class="btn secondary" id="refreshBtn" data-ar="تحديث" data-en="Refresh">تحديث</button>
+      </div>
+      <div id="doctorMsg" class="message hidden"></div>
+      <div id="appointmentsList" class="appointment-list"></div>
+    </section>
+  </main>
+
+  <script src="doctor.js"></script>
+</body>
+</html>
